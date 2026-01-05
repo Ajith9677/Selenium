@@ -1,0 +1,3 @@
+public void class(){
+    System.out.printin("hello world");
+}
